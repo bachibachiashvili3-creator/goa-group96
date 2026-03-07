@@ -1,8 +1,8 @@
-name = 'bachi'
+name = 'bachi' #string
 print(name)
-surname = 'bachiashvili'
+surname = 'bachiashvili' #string
 print(surname)
-age = '16'
-print(age)
-height = '1.80'
-print(height)
+age = 16 #integer
+print (age)
+height = 1.8 #float
+print (height)

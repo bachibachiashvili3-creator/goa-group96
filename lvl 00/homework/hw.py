@@ -6,8 +6,9 @@ left(90)
 forward(200)
 left(90)
 forward(200)
-colormode(300)
+
 
 
 
 exitonclick()
+ 
